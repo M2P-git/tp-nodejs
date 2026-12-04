@@ -12,7 +12,10 @@ précédente**.
 | `s02-modele-execution/` | 2 | Boucle d'événements, asynchronisme, pool de threads, streams |
 | `s03-plateforme/` | 3 | Modules, paquets, outillage, premier serveur HTTP |
 | `s04-salon-en-ligne/` | 4 | npm, Express et une première API web, avec sa page ; [atelier sécurité npm](s04-salon-en-ligne/securite/README.md) |
-| `s05-…` et suivants | 5 et suivantes | Projet fil rouge RDV-Hub : énoncés, version de référence, critères des jalons |
+| `s05-architecture-api/` | 5 | Projet fil rouge RDV-Hub : une API en couches, validée et testée |
+| `s06-donnees-mongodb/` | 6 | Les rendez-vous dans MongoDB : index unique, identifiants, filtres sûrs |
+| `s07-securite-api/` | 7 | Comptes, mots de passe argon2id, jetons, droits, audit d'un code écrit par une IA |
+| `s08-…` et suivants | 8 et suivantes | Mise en ligne et projet : énoncés, version de référence, critères des jalons |
 
 Les dossiers apparaissent au fil des séances. Chaque publication porte une **étiquette**
 (*tag*) : `seance-01`, `seance-02`, etc.

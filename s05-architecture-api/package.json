@@ -1,0 +1,13 @@
+{
+  "name": "rdv-s05",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "node --watch serveur.mjs",
+    "start": "node serveur.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": { "express": "5.3.0", "zod": "^4.0.0" }
+}

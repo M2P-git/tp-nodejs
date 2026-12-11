@@ -2,8 +2,7 @@
 
 Dépôt des travaux pratiques du module **Node.js : du modèle d'exécution à la mission
 freelance**. L'enseignant y publie, **à chaque séance**, le matériel de la séance (énoncé,
-démonstrations, exercices avec tests automatiques) et la **correction de la séance
-précédente**.
+démonstrations, exercices avec tests automatiques).
 
 | Dossier | Séance | Contenu |
 |---|---|---|
@@ -177,17 +176,17 @@ Vous pouvez travailler **uniquement** sur votre branche et y intégrer chaque no
 ```bash
 git switch travail/s01        # retourner sur votre branche
 git fetch origin
-git merge origin/main         # intégrer la nouvelle séance (et la correction) dans VOTRE branche
+git merge origin/main         # intégrer la nouvelle séance dans VOTRE branche
 ```
 
-En cas de **conflit** (vous et l'enseignant avez modifié les mêmes lignes, typiquement un
-exercice corrigé), Git marque les fichiers concernés :
+En cas de **conflit** (vous et l'enseignant avez modifié les mêmes lignes), Git marque les
+fichiers concernés :
 
 ```text
 <<<<<<< HEAD
 … votre version …
 =======
-… la version de l'enseignant (correction) …
+… la version de l'enseignant …
 >>>>>>> origin/main
 ```
 
@@ -201,10 +200,10 @@ Autre option : démarrer une nouvelle branche par séance, à partir de la versi
 git switch -c travail/s02 origin/main
 ```
 
-## 5. Comparer votre travail avec la correction
+## 5. Comparer votre travail avec la version publiée
 
-La correction de la séance N arrive dans `main` à la séance N + 1 et **remplace** les
-fichiers de départ. Pour comparer votre version avec la correction :
+Quand l'enseignant met à jour une séance, ses fichiers changent dans `main`. Pour comparer
+votre version avec la version publiée :
 
 ```bash
 git diff travail/s01 main -- s01-javascript/exercices/ex2-limiteur.mjs

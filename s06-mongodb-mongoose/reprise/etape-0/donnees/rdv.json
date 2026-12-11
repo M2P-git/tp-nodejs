@@ -1,0 +1,442 @@
+[
+  {
+    "_id": {
+      "$oid": "6b0e7ebca1b2c3d400000001"
+    },
+    "client": "Awa",
+    "date": "2026-12-18",
+    "heure": "09:00",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e7ef8a1b2c3d400000002"
+    },
+    "client": "Lina",
+    "date": "2026-12-18",
+    "heure": "10:30",
+    "prestation": "couleur",
+    "prix": 40,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e7f34a1b2c3d400000003"
+    },
+    "client": "Karim",
+    "date": "2026-12-18",
+    "heure": "14:00",
+    "prestation": "barbe",
+    "prix": 10,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e7f70a1b2c3d400000004"
+    },
+    "client": "Yanis",
+    "date": "2026-12-19",
+    "heure": "15:30",
+    "prestation": "soin",
+    "prix": 25,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e7faca1b2c3d400000005"
+    },
+    "client": "Fatou",
+    "date": "2026-12-19",
+    "heure": "11:00",
+    "prestation": "brushing",
+    "prix": 20,
+    "statut": "annule"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e7fe8a1b2c3d400000006"
+    },
+    "client": "Ines",
+    "date": "2026-12-19",
+    "heure": "09:30",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8024a1b2c3d400000007"
+    },
+    "client": "Omar",
+    "date": "2026-12-14",
+    "heure": "09:00",
+    "prestation": "barbe",
+    "prix": 10,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8060a1b2c3d400000008"
+    },
+    "client": "Chloé",
+    "date": "2026-12-14",
+    "heure": "10:00",
+    "prestation": "couleur",
+    "prix": 40,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e809ca1b2c3d400000009"
+    },
+    "client": "Ali",
+    "date": "2026-12-14",
+    "heure": "11:30",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e80d8a1b2c3d40000000a"
+    },
+    "client": "Nadia",
+    "date": "2026-12-14",
+    "heure": "14:00",
+    "prestation": "soin",
+    "prix": 25,
+    "statut": "annule"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8114a1b2c3d40000000b"
+    },
+    "client": "Hugo",
+    "date": "2026-12-14",
+    "heure": "16:30",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8150a1b2c3d40000000c"
+    },
+    "client": "Sarah",
+    "date": "2026-12-15",
+    "heure": "09:30",
+    "prestation": "brushing",
+    "prix": 20,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e818ca1b2c3d40000000d"
+    },
+    "client": "Mehdi",
+    "date": "2026-12-15",
+    "heure": "10:30",
+    "prestation": "barbe",
+    "prix": 10,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e81c8a1b2c3d40000000e"
+    },
+    "client": "Anaïs",
+    "date": "2026-12-15",
+    "heure": "11:00",
+    "prestation": "soin",
+    "prix": 25,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8204a1b2c3d40000000f"
+    },
+    "client": "Julien",
+    "date": "2026-12-15",
+    "heure": "14:30",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8240a1b2c3d400000010"
+    },
+    "client": "Salma",
+    "date": "2026-12-15",
+    "heure": "15:00",
+    "prestation": "couleur",
+    "prix": 40,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e827ca1b2c3d400000011"
+    },
+    "client": "Théo",
+    "date": "2026-12-15",
+    "heure": "17:00",
+    "prestation": "barbe",
+    "prix": 10,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e82b8a1b2c3d400000012"
+    },
+    "client": "Amine",
+    "date": "2026-12-16",
+    "heure": "09:00",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e82f4a1b2c3d400000013"
+    },
+    "client": "Léa",
+    "date": "2026-12-16",
+    "heure": "10:00",
+    "prestation": "brushing",
+    "prix": 20,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8330a1b2c3d400000014"
+    },
+    "client": "Rayan",
+    "date": "2026-12-16",
+    "heure": "11:30",
+    "prestation": "barbe",
+    "prix": 10,
+    "statut": "annule"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e836ca1b2c3d400000015"
+    },
+    "client": "Emma",
+    "date": "2026-12-16",
+    "heure": "13:30",
+    "prestation": "soin",
+    "prix": 25,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e83a8a1b2c3d400000016"
+    },
+    "client": "Bilal",
+    "date": "2026-12-16",
+    "heure": "15:00",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e83e4a1b2c3d400000017"
+    },
+    "client": "Zoé",
+    "date": "2026-12-16",
+    "heure": "16:00",
+    "prestation": "couleur",
+    "prix": 40,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8420a1b2c3d400000018"
+    },
+    "client": "Awa",
+    "date": "2026-12-17",
+    "heure": "09:30",
+    "prestation": "brushing",
+    "prix": 20,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e845ca1b2c3d400000019"
+    },
+    "client": "Samir",
+    "date": "2026-12-17",
+    "heure": "10:30",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8498a1b2c3d40000001a"
+    },
+    "client": "Manon",
+    "date": "2026-12-17",
+    "heure": "12:00",
+    "prestation": "soin",
+    "prix": 25,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e84d4a1b2c3d40000001b"
+    },
+    "client": "Youssef",
+    "date": "2026-12-17",
+    "heure": "14:00",
+    "prestation": "barbe",
+    "prix": 10,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8510a1b2c3d40000001c"
+    },
+    "client": "Camille",
+    "date": "2026-12-17",
+    "heure": "15:30",
+    "prestation": "brushing",
+    "prix": 20,
+    "statut": "annule"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e854ca1b2c3d40000001d"
+    },
+    "client": "Nora",
+    "date": "2026-12-17",
+    "heure": "17:00",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8588a1b2c3d40000001e"
+    },
+    "client": "Elias",
+    "date": "2026-12-18",
+    "heure": "11:30",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e85c4a1b2c3d40000001f"
+    },
+    "client": "Maya",
+    "date": "2026-12-18",
+    "heure": "13:00",
+    "prestation": "soin",
+    "prix": 25,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8600a1b2c3d400000020"
+    },
+    "client": "Adam",
+    "date": "2026-12-18",
+    "heure": "15:00",
+    "prestation": "brushing",
+    "prix": 20,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e863ca1b2c3d400000021"
+    },
+    "client": "Clara",
+    "date": "2026-12-18",
+    "heure": "17:00",
+    "prestation": "couleur",
+    "prix": 40,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8678a1b2c3d400000022"
+    },
+    "client": "Ilyes",
+    "date": "2026-12-18",
+    "heure": "17:30",
+    "prestation": "barbe",
+    "prix": 10,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e86b4a1b2c3d400000023"
+    },
+    "client": "Hugo",
+    "date": "2026-12-19",
+    "heure": "11:00",
+    "prestation": "barbe",
+    "prix": 10,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e86f0a1b2c3d400000024"
+    },
+    "client": "Jade",
+    "date": "2026-12-19",
+    "heure": "10:00",
+    "prestation": "couleur",
+    "prix": 40,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e872ca1b2c3d400000025"
+    },
+    "client": "Lucas",
+    "date": "2026-12-19",
+    "heure": "12:30",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e8768a1b2c3d400000026"
+    },
+    "client": "Sofia",
+    "date": "2026-12-19",
+    "heure": "14:00",
+    "prestation": "brushing",
+    "prix": 20,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e87a4a1b2c3d400000027"
+    },
+    "client": "Kenza",
+    "date": "2026-12-19",
+    "heure": "16:30",
+    "prestation": "soin",
+    "prix": 25,
+    "statut": "confirme"
+  },
+  {
+    "_id": {
+      "$oid": "6b0e87e0a1b2c3d400000028"
+    },
+    "client": "Paul",
+    "date": "2026-12-19",
+    "heure": "17:30",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  }
+]

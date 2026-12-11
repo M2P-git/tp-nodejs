@@ -13,7 +13,7 @@ précédente**.
 | `s03-plateforme/` | 3 | Modules, paquets, outillage, premier serveur HTTP |
 | `s04-salon-en-ligne/` | 4 | npm, Express et une première API web, avec sa page ; [atelier sécurité npm](s04-salon-en-ligne/securite/README.md) |
 | `s05-structurer-projet/` | 5 | Projet fil rouge RDV-Hub : d'un fichier unique à un vrai projet Node.js en couches, étape par étape |
-| *(à venir)* | 6 | MongoDB : installation, requêtes, puis Mongoose dans le projet RDV-Hub |
+| `s06-mongodb-mongoose/` | 6 | MongoDB : installation, requêtes dans Compass, puis Mongoose dans le projet RDV-Hub, étape par étape |
 
 Les dossiers apparaissent au fil des séances. Chaque publication porte une **étiquette**
 (*tag*) : `seance-01`, `seance-02`, etc.

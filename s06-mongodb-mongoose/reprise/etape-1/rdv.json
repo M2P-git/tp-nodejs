@@ -1,0 +1,56 @@
+[
+  {
+    "id": "a1f3c9e2",
+    "client": "Awa",
+    "date": "2026-12-18",
+    "heure": "09:00",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  },
+  {
+    "id": "b7d2e410",
+    "client": "Lina",
+    "date": "2026-12-18",
+    "heure": "10:30",
+    "prestation": "couleur",
+    "prix": 40,
+    "statut": "confirme"
+  },
+  {
+    "id": "c90b11f5",
+    "client": "Karim",
+    "date": "2026-12-18",
+    "heure": "14:00",
+    "prestation": "barbe",
+    "prix": 10,
+    "statut": "confirme"
+  },
+  {
+    "id": "e2c7f9b8",
+    "client": "Yanis",
+    "date": "2026-12-19",
+    "heure": "15:30",
+    "prestation": "soin",
+    "prix": 25,
+    "statut": "confirme"
+  },
+  {
+    "id": "d4e8a273",
+    "client": "Fatou",
+    "date": "2026-12-19",
+    "heure": "11:00",
+    "prestation": "brushing",
+    "prix": 20,
+    "statut": "annule"
+  },
+  {
+    "id": "f05a6d31",
+    "client": "Ines",
+    "date": "2026-12-19",
+    "heure": "09:30",
+    "prestation": "coupe",
+    "prix": 15,
+    "statut": "confirme"
+  }
+]

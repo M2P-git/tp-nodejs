@@ -1,0 +1,6 @@
+{
+  "client": "Pirate",
+  "date": { "$gt": "" },
+  "heure": "10:00",
+  "prestation": "coupe"
+}

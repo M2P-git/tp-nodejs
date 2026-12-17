@@ -19,3 +19,6 @@ dist/
 .DS_Store
 Thumbs.db
 .idea/
+
+# Jupyter : sauvegardes automatiques des notebooks
+.ipynb_checkpoints/

@@ -13,6 +13,7 @@ démonstrations, exercices avec tests automatiques).
 | `s04-salon-en-ligne/` | 4 | npm, Express et une première API web, avec sa page ; [atelier sécurité npm](s04-salon-en-ligne/securite/README.md) |
 | `s05-structurer-projet/` | 5 | Projet fil rouge RDV-Hub : d'un fichier unique à un vrai projet Node.js en couches, étape par étape |
 | `s06-mongodb-mongoose/` | 6 | MongoDB : installation, requêtes dans Compass, puis Mongoose dans le projet RDV-Hub, étape par étape |
+| `s07-express-mongodb/` | 7 | Deux notebooks (Jupyter + Docker, rien d'autre à installer) : Express l'essentiel, puis MongoDB et Mongoose |
 
 Les dossiers apparaissent au fil des séances. Chaque publication porte une **étiquette**
 (*tag*) : `seance-01`, `seance-02`, etc.

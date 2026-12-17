@@ -1,0 +1,31 @@
+# Lancer depuis le dossier de la séance : docker compose -f docker/compose.yaml up -d
+# (ou lancer.bat / lancer.sh). Deux machines : Jupyter (Node.js 24) et MongoDB 8.0.
+name: notebooks-nodejs
+services:
+  jupyter:
+    build: .
+    image: notebooks-nodejs:24
+    ports:
+      - "127.0.0.1:8890:8888"     # Jupyter : http://127.0.0.1:8890 (seulement depuis ce poste)
+    environment:
+      # dans la machine Jupyter, MongoDB s'appelle « mongo »
+      MONGODB_URI: mongodb://mongo:27017/rdv_hub
+    volumes:
+      - ..:/depot                  # le dossier de la séance : notebooks et données
+    depends_on:
+      mongo:
+        condition: service_healthy
+  mongo:
+    image: mongo:8.0
+    ports:
+      # MongoDB Compass, depuis votre PC : mongodb://localhost:27018
+      - "127.0.0.1:27018:27017"
+    volumes:
+      - donnees-mongo:/data/db     # les données survivent à l'arrêt de la machine
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+volumes:
+  donnees-mongo:
